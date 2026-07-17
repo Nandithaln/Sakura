@@ -237,5 +237,3 @@ Built with ❤️ for Japanese language learners worldwide. がんばってく�
 ---
 
 **Happy Learning! 🌸✨**
-#   S a k u r a  
- 
